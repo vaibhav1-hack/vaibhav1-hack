@@ -1,35 +1,49 @@
-## Hi there 👋
-I am vaibhav 
-Cloud & DevOps Engineer in training, focused on AWS, Linux, Devops and Aiops automations
-<!--
-**vaibhav1-hack/vaibhav1-hack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi there 👋  
+I’m **Vaibhav**  
 
-Here are some ideas to get you started:
+Cloud & DevOps Engineer in training, focused on **AWS, Linux, DevOps, and AIOps automation**.  
+I learn by building real-world cloud infrastructure and automation projects.
 
+---
 
--🛠️ Skills
-    - Cloud: AWS (EC2, S3, IAM, Lambda, CloudWatch)
-    - OS: Linux (Ubuntu, Amazon Linux)
-    - DevOps: Docker, CI/CD basics
-    - Scripting: Bash
-    - Monitoring: CloudWatch
-    - Networking: VPC, Security Groups, NAC
-  🚀 Projects
+## 🛠️ Skills
+- **Cloud:** AWS (EC2, S3, IAM, Lambda, CloudWatch)
+- **OS:** Linux (Ubuntu, Amazon Linux)
+- **DevOps:** Docker, CI/CD (basics)
+- **Scripting:** Bash
+- **Monitoring:** CloudWatch
+- **Networking:** VPC, Security Groups, NACL
 
-      🔹 AWS EC2 Auto Shutdown using Lambda
-      - Reduced cloud cost by automating EC2 shutdown
-      - Used EventBridge Scheduler + IAM roles
-      - Logs monitored via CloudWatch
-      
-      🔹 Server Health Monitoring (Linux)
-      - Bash script to monitor disk, CPU & Apache status
-      - Cron-based automation
-      - Alerts via logs
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with 
-- 💬 Ask me about ...
-- 📫 How to reach me: 
-        Whatsapp : +91 9929915329
-        email : vaibhavswarnkar281@gmail.com
-- 😄 Pronouns: He/him
+---
 
+## 🚀 Projects (so far)
+
+### 🔹 AWS EC2 Auto Shutdown using Lambda
+- Reduced cloud cost by automating EC2 shutdown
+- Used EventBridge Scheduler with least-privilege IAM roles
+- Monitoring and logs via CloudWatch
+
+### 🔹 Server Health Monitoring (Linux)
+- Bash script to monitor disk usage, CPU, and Apache service
+- Automated execution using cron jobs
+- Logs generated for alerting and troubleshooting
+
+---
+
+## 📚 Currently Learning
+- Docker & containerization
+- Git & GitHub workflows
+- CI/CD pipelines
+- Kubernetes fundamentals
+- Infrastructure automation & monitoring
+
+---
+
+## 📫 How to reach me
+- **WhatsApp:** +91 9929915329  
+- **Email:** vaibhavswarnkar281@gmail.com  
+
+---
+
+## 😄 Pronouns
+He/Him
